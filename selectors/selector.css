@@ -1,0 +1,26 @@
+body{
+    font-size: small;
+}
+
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+h1, h3{
+    color: red;
+}
+p{
+    color: blueviolet;
+}
+
+.gray{
+    color: gray;
+}
+
+#pink{
+    color: pink;
+}
+
+p span{
+    text-transform: uppercase;
+    background: gold;
+}
