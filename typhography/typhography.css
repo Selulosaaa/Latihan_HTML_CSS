@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+    background-color: purple;
+    padding: 25%;
+    font-size: large;
+}
+
+p{
+    color: white;
+    text-decoration:underline; /* memberi sebuah dekorasi tambahan */
+    text-transform: capitalize; /* mengubah bentuk teks */
+    text-align: justify; /* menyesuaikan posisi teks */
+    line-height: 1.5; /* memberi sebuah jarak antar baris */
+    letter-spacing: 1.0; /* memberi jarak antar kata */
+    font-weight: bold; /* memberi ketebalan pada setiap kata */
+    font-style: oblique; /* memberi style/bentuk lain dari teks */
+    font-family: "Roboto", sans-serif;; /* memberikan gaya font pada teks */
+}
