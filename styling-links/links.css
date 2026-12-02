@@ -1,0 +1,18 @@
+body{
+    padding: 10%;
+}
+
+a{
+    text-decoration: none; /* dapat menghilangkan garis bawah pada link */
+    color: red; /* mengubah warna link */
+    cursor: pointer; /* mengubah kursor ketika kursor menuju link*/
+}
+
+a:visited {
+    color: darkred
+}
+
+a:hover, a:focus{
+    color:aqua;
+    transition: color 0.5s ease;
+}
