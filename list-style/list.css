@@ -1,0 +1,10 @@
+body{
+ padding: 5% 10%;
+ font-family:'Times New Roman', Times, serif
+}
+
+ul{
+ list-style-type:none;
+ padding: 0;
+ line-height: 30px;
+}
